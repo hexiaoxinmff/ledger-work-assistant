@@ -3,8 +3,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[2]
-SPEC=importlib.util.spec_from_file_location("check_delivery",ROOT/"tools/check_delivery.py")
+ROOT=Path(__file__).resolve().parents[3]
+SPEC=importlib.util.spec_from_file_location("check_delivery",ROOT/"ledger-organizer/tools/check_delivery.py")
 module=importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(module)
 

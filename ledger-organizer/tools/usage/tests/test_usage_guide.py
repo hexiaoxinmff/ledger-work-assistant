@@ -4,7 +4,7 @@ import zipfile
 from pathlib import Path
 import importlib.util
 
-SCRIPT = Path(__file__).resolve().parents[1] / "usage" / "create_usage_guide.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "create_usage_guide.py"
 spec = importlib.util.spec_from_file_location("create_usage_guide", SCRIPT)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
